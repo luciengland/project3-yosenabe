@@ -20,6 +20,7 @@ on_path(X,Y,X,K) :- target(X,Y,X,YY), YY < Y, K = YY..Y.
 :- on_path(X,Y,K,L), on_path(XX,YY,K,L), X != XX.
 :- on_path(X,Y,K,L), on_path(XX,YY,K,L), X == XX, Y != YY.
 
+%question 4 developing the summation
 area_sum(A,S) :-
     area(_,_,A),
     S = #sum {
